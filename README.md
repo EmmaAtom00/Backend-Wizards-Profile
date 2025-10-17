@@ -73,7 +73,7 @@ _The environment variables are validated on startup via a utility function to en
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/emmaatom00/backend-wizards-stage0.git
+git clone https://github.com/emmaatom00/Backend-Wizards-Profile.git
 cd backend-wizards-stage0
 ```
 
@@ -89,7 +89,6 @@ npm install
 MY_EMAIL=you@example.com
 MY_NAME=Your Full Name
 MY_STACK=Node.js/Express
-PORT=3000
 ```
 
 > _Only `MY_EMAIL` is strictly required; the others will default with warnings if omitted._
@@ -97,7 +96,7 @@ PORT=3000
 4. **Start the server**
 
 ```bash
-node index.js
+npm start
 ```
 
 5. **Access the endpoint**
